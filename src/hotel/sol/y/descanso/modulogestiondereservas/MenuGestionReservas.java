@@ -90,6 +90,35 @@ public class MenuGestionReservas {
                 return;
             }
 
+            /*TipoHabitacion tipo = habitacion.getTipo();
+            
+            System.out.println("Habitacion de tipo: "+ tipo);
+             
+            int personas = leerEntero("Ingrese el número de personas a registrar: ");
+             
+            switch (tipo) {
+                case INDIVIDUAL:
+                    if (personas != 1) {
+                        System.out.println("❌ Exceso de personas en la habitación INDIVIDUAL");
+                        return;
+                    }
+                    break;
+
+                case DOBLE:
+                    if (personas != 4) {
+                        System.out.println("❌ Exceso de personas en la habitación DOBLE");
+                        return;
+                    }
+                    break;
+
+                case FAMILIAR:
+                    if (personas != 6) {
+                        System.out.println("❌ Exceso de personas en la habitación FAMILIAR");
+                        return;
+                    }
+                    break;
+                }*/ 
+
             LocalDate entrada = LocalDate.parse(
                     leerTexto("Fecha entrada (YYYY-MM-DD): ")
             );
